@@ -1,0 +1,1 @@
+* [Laravel SVG mimetype validation issue](https://github.com/JamesDeGreese/Boartech-Comunity/wiki/Laravel-SVG-validation)
