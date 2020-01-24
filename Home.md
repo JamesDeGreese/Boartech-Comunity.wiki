@@ -7,3 +7,4 @@ Cсылки на книги и публикации добавляются не�
 ## [Books](https://github.com/JamesDeGreese/Boartech-Comunity/wiki/Books)
 ## [Habro-links](https://github.com/JamesDeGreese/Boartech-Comunity/wiki/Habro-links)
 ## [Tasks and Solutions](https://github.com/JamesDeGreese/Boartech-Comunity/wiki/Tasks-and-solutions)
+## [Tools and Utilities](https://github.com/JamesDeGreese/Boartech-Comunity/wiki/Tools-and-Utilities)
