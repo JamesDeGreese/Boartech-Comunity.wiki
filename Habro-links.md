@@ -3,3 +3,4 @@ List of habr-style posts
 * [9 советов по повышению производительности Vue](https://habr.com/ru/post/483042/)
 * [«Эти глупые правила, которые всех раздражают»: обсуждение практик работы с полями для ввода паролей](https://habr.com/ru/company/1cloud/blog/475774/)
 * [Как проверить паспорт на действительность](https://habr.com/ru/company/hflabs/blog/478538/)
+* [Сайт с бестпрактисами и примерами паттернов на Laravel](https://laravel.demiart.ru/)
