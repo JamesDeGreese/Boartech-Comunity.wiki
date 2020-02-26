@@ -4,3 +4,4 @@ List of habr-style posts
 * [«Эти глупые правила, которые всех раздражают»: обсуждение практик работы с полями для ввода паролей](https://habr.com/ru/company/1cloud/blog/475774/)
 * [Как проверить паспорт на действительность](https://habr.com/ru/company/hflabs/blog/478538/)
 * [Сайт с бестпрактисами и примерами паттернов на Laravel](https://laravel.demiart.ru/)
+* [Утечка памяти в Nuxt на стороне сервера при использовании SSR](https://habr.com/ru/post/489838/)
