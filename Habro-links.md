@@ -5,3 +5,4 @@ List of habr-style posts
 * [Как проверить паспорт на действительность](https://habr.com/ru/company/hflabs/blog/478538/)
 * [Сайт с бестпрактисами и примерами паттернов на Laravel](https://laravel.demiart.ru/)
 * [Утечка памяти в Nuxt на стороне сервера при использовании SSR](https://habr.com/ru/post/489838/)
+* [Полезные заметки касаемо особенностей работы с постгресом](https://wiki.postgresql.org/wiki/Don't_Do_This)
