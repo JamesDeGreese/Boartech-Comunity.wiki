@@ -6,3 +6,4 @@ List of habr-style posts
 * [Сайт с бестпрактисами и примерами паттернов на Laravel](https://laravel.demiart.ru/)
 * [Утечка памяти в Nuxt на стороне сервера при использовании SSR](https://habr.com/ru/post/489838/)
 * [Полезные заметки касаемо особенностей работы с постгресом](https://wiki.postgresql.org/wiki/Don't_Do_This)
+* [Form design patterns. Выдержки из книги](https://habr.com/ru/post/500562/)
